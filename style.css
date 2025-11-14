@@ -1,0 +1,199 @@
+:root {
+  --bg: #111111;
+  --panel: #1a1a1a;
+  --muted: #bbbbbb;
+  --text: #ffffff;
+  --accent: #f15a22;      /* Laranja AutoZone */
+  --accent-2: #fbb040;    /* Dourado vibrante */
+  --danger: #e63946;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Roboto", system-ui, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.app-header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: var(--panel);
+  border-bottom: 2px solid var(--accent);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  padding: 0;
+}
+ 
+.brand .logo {
+  height: 80px; 
+  width: auto;
+  object-fit: contain;
+  transform: translateY(4px);
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.6));
+  transition: transform 0.2s ease;
+}
+ 
+.brand .logo:hover {
+  transform: scale(1.08);
+}
+.search {
+  flex: 1;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #2a2f3a;
+  background: #0d0f14;
+  color: var(--text);
+  padding: 0 14px;
+  font-size: 18px;
+}
+.admin {
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--accent);
+  color: #111;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* ===== MAIN GRID ===== */
+.app-main {
+  display: grid;
+  grid-template-columns: 260px 1fr 380px;
+  height: calc(100vh - 72px);
+}
+
+/* ===== CATEGORIES ===== */
+.categories {
+  background: var(--panel);
+  padding: 12px;
+  border-right: 1px solid #333;
+  overflow-y: auto;
+}
+.categories button {
+  width: 100%;
+  text-align: left;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid #2a2f3a;
+  background: #121212;
+  color: var(--text);
+  font-size: 18px;
+  transition: 0.2s;
+}
+.categories button.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(241,90,34,0.25) inset;
+}
+
+/* ===== PRODUCTS GRID ===== */
+.content { padding: 16px; overflow-y: auto; }
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+  gap: 16px; 
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #22252e;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.card img { 
+  width: 100%; 
+  height: 140px; 
+  object-fit: cover; 
+  background: #111; 
+}
+.card .info { 
+  padding: 12px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px; 
+}
+.card .title { font-weight: 700; font-size: 18px; }
+.card .price { color: var(--accent-2); font-weight: 700; }
+.card button {
+  margin-top: auto;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #111;
+  font-weight: 800;
+  border: 0;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== CART ===== */
+.cart {
+  background: var(--panel);
+  border-left: 1px solid #333;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.cart h2 { margin: 0 0 12px 0; color: var(--accent-2); }
+.cart-items { 
+  flex: 1; 
+  overflow-y: auto; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+}
+.cart-item {
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+.cart-item .name { font-weight: 700; }
+.cart-item .subtotal { font-weight: 700; color: var(--accent-2); }
+.cart-footer { border-top: 1px solid #333; padding-top: 12px; }
+.totals { display: flex; justify-content: space-between; font-size: 20px; }
+.checkout {
+  height: 52px;
+  border-radius: 14px;
+  border: 0;
+  background: var(--accent);
+  color: #111;
+  font-size: 18px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.modal.hidden { display: none; }
+.modal .box {
+  width: min(640px, 100%);
+  background: var(--panel);
+  border: 1px solid #2a2f3a;
+  border-radius: 16px;
+  padding: 16px;
+}

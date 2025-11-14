@@ -1,0 +1,101 @@
+{
+    "categorias": [
+      {
+        "nome": "Óleo e Lubrificantes",
+        "produtos": [
+          {
+            "id": 1,
+            "nome": "Óleo de Motor 5W30 Sintético",
+            "descricao": "Lubrificante premium sintético para motores flex e gasolina.",
+            "preco": 39.90,
+            "imagem": "https://images.tcdn.com.br/img/img_prod/1027273/oleo_de_motor_mobil_super_5w30_sintetico_api_sp_e_dexos_1_407_1_2757549d8d203cebf5fc454f8e913860.jpg"
+          },
+          {
+            "id": 2,
+            "nome": "Aditivo para Radiador Long Life",
+            "descricao": "Protege o sistema de arrefecimento e evita corrosão.",
+            "preco": 30.50,
+            "imagem": "https://img.lojadomecanico.com.br/IMAGENS/32/376/111097/Aditivo-para-Radiador-Concentrado-Organi-koube-120021.JPG"
+          }
+        ]
+      },
+      {
+        "nome": "Filtros",
+        "produtos": [
+          {
+            "id": 3,
+            "nome": "Filtro de Ar Motor",
+            "descricao": "Garante melhor desempenho e proteção contra impurezas.",
+            "preco": 35.99,
+            "imagem": "https://marquinhom.vteximg.com.br/arquivos/ids/184118-1000-1000/04296000_zoom1.jpg?v=636793914254200000g"
+          },
+          {
+            "id": 4,
+            "nome": "Filtro de Óleo Lubrificante",
+            "descricao": "Retém partículas e impurezas do óleo, aumentando a vida útil do motor.",
+            "preco": 24.99,
+            "imagem": "https://images.tcdn.com.br/img/img_prod/1027273/filtro_de_oleo_lubrificante_tecfil_tm5_853_1_9d4bd858b8d42b5148fffa3d9f2793ba.jpg"
+          }
+        ]
+      },
+      {
+        "nome": "Sistema de Freios",
+        "produtos": [
+          {
+            "id": 5,
+            "nome": "Pastilha de Freio Dianteira",
+            "descricao": "Material cerâmico de alta durabilidade e frenagem suave.",
+            "preco": 109.90,
+            "imagem": "https://m.media-amazon.com/images/I/61ZWR9ErMKL.jpg"
+          },
+          {
+            "id": 6,
+            "nome": "Fluido de Freio DOT 4",
+            "descricao": "Resiste a altas temperaturas e garante eficiência na frenagem.",
+            "preco": 35.00,
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbna80aYGOvEUUDAGb3jvkprzNOAVOuJxDNw&s"
+          }
+        ]
+      },
+      {
+        "nome": "Elétrica e Iluminação",
+        "produtos": [
+          {
+            "id": 7,
+            "nome": "Lâmpada Farol H7 12V 55W",
+            "descricao": "Alta luminosidade e longa duração, padrão automotivo.",
+            "preco": 59.90,
+            "imagem": "https://images.tcdn.com.br/img/img_prod/1241694/lampada_farol_he_h7_12v_24v_55w_319_1_52f41252bd5b7d4fa3cb8d3dfc7ef71c.jpg"
+          },
+          {
+            "id": 8,
+            "nome": "Bateria Moura 60Ah",
+            "descricao": "Bateria selada de alta performance, garantia de 18 meses.",
+            "preco": 399.00,
+            "imagem": "https://lojamm.vtexassets.com/arquivos/ids/220424/02.jpg?v=637873668047200000"
+          }
+        ]
+      },
+      {
+        "nome": "Suspensão e Direção",
+        "produtos": [
+          {
+            "id": 9,
+            "nome": "Amortecedor Dianteiro Cofap",
+            "descricao": "Conforto e estabilidade, tecnologia pressurizada.",
+            "preco": 349.00,
+            "imagem": "https://images.tcdn.com.br/img/img_prod/830691/amortecedor_dianteiro_e_traseiro_super_cofap_45188_5409_2_28743b03be03cae90133b03401b9274a.png"
+          },
+          {
+            "id": 10,
+            "nome": "Bucha de Bandeja Dianteira",
+            "descricao": "Peça de reposição original com alta resistência e durabilidade.",
+            "preco": 44.99,
+            "imagem": "https://static.motor100.com.br/public/motor100/imagens/produtos/bucha-da-bandeja-dianteiro-direito-esquerdo-mobensani-mb-1000-67002.jpg"
+          }
+        ]
+      }
+    ]
+  }
+  
+  

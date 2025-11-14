@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoZona Peças</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <img src="./img/logo.png" alt="AutoZone" class="logo">
+      </div>
+    <input id="search" class="search" placeholder="Buscar peça ou acessório..." />
+    <button id="adminBtn" class="admin">Painel</button>
+  </header>
+ 
+  <main class="app-main">
+    <nav id="categories" class="categories"></nav>
+ 
+    <section class="content">
+      <div id="grid" class="grid"></div>
+    </section>
+ 
+    <aside class="cart">
+      <h2>Seu Carrinho</h2>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="totals">
+          <span>Total</span>
+          <strong id="total">R$ 0,00</strong>
+        </div>
+        <button id="checkout" class="checkout">Finalizar Compra</button>
+      </div>
+    </aside>
+  </main>
+ 
+  <div id="modal" class="modal hidden"></div>
+ 
+  <script src="renderer.js"></script>
+</body>
+</html>
